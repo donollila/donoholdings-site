@@ -87,6 +87,10 @@ details > div p:last-child{margin-bottom:0}
 .app-id img{width:84px;height:84px;border-radius:19px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
 .cta{display:inline-flex;align-items:center;gap:10px;margin-top:10px;background:var(--brass-hi);color:#2a2112;text-decoration:none;font-weight:600;padding:13px 22px;border-radius:12px}
 .cta:hover{color:#2a2112;background:#e6c58a}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:10px}
+.ctas .cta{margin-top:0}
+.cta-alt{background:transparent;color:#f6e7c3;border:1px solid rgba(246,231,195,.55)}
+.cta-alt:hover{background:rgba(246,231,195,.12);color:#fff}
 .price{font-size:.92rem;color:#cfc8b8;margin-top:12px}
 .hero-shot{justify-self:center;width:min(300px,100%);border-radius:30px;box-shadow:0 0 0 6px #0a1a16,0 0 0 7px rgba(255,255,255,.14),0 28px 60px rgba(0,0,0,.45)}
 
