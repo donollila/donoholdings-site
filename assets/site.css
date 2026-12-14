@@ -142,3 +142,32 @@ details > div p:last-child{margin-bottom:0}
 .author p{margin:0}
 @media (max-width:560px){.author{flex-direction:column;align-items:center;text-align:left}.author img{width:140px;height:140px}}
 .author-contact{margin-top:16px}
+
+/* Coming-soon app pages: each app keeps its own colors in the hero */
+.soon-badge{display:inline-block;font:600 .78rem/1 var(--f-body);letter-spacing:.14em;text-transform:uppercase;padding:7px 11px;border-radius:999px;margin:0 0 14px}
+.lift-hero{background:radial-gradient(110% 120% at 30% 0%,#2a2d33,#17191d 55%,#0d0e10);color:#ecedef}
+.lift-hero h1{color:#f6f6f7}
+.lift-hero .tag{color:#f5a35c}
+.lift-hero p{color:#c9ccd2}
+.lift-hero .soon-badge{background:rgba(242,140,56,.16);color:#f5a35c;border:1px solid rgba(242,140,56,.45)}
+.lift-hero .cta{background:#f28c38;color:#1a1208}
+.lift-hero .cta:hover{background:#f5a35c;color:#1a1208}
+.lift-hero .hero-shot{box-shadow:0 0 0 6px #08090a,0 0 0 7px rgba(255,255,255,.12),0 28px 60px rgba(0,0,0,.5)}
+.cert-hero{background:radial-gradient(110% 120% at 30% 0%,#1c3a5c,#0f1c2e 55%,#081220);color:#e6eef6}
+.cert-hero h1{color:#f3f7fb}
+.cert-hero .tag{color:#5cc8d6}
+.cert-hero p{color:#c3d0de}
+.cert-hero .soon-badge{background:rgba(61,181,198,.16);color:#6fd2df;border:1px solid rgba(61,181,198,.45)}
+.cert-hero .cta{background:#3db5c6;color:#06202a}
+.cert-hero .cta:hover{background:#6fd2df;color:#06202a}
+.cert-hero .cta-alt{background:transparent;color:#d8eef2;border-color:rgba(111,210,223,.55)}
+.cert-hero .cta-alt:hover{background:rgba(111,210,223,.12);color:#fff}
+.cert-hero .hero-shot{box-shadow:0 0 0 6px #050c16,0 0 0 7px rgba(255,255,255,.12),0 28px 60px rgba(0,0,0,.5)}
+.soon-note{font-size:.92rem;margin-top:12px}
+.lift-hero .soon-note{color:#a9adb5}
+.cert-hero .soon-note{color:#a7b8ca}
+.gallery.three{grid-template-columns:repeat(3,minmax(0,1fr));max-width:780px}
+.features.accent > div{border-top:3px solid var(--accent,var(--brass));padding-top:14px}
+.lift{--accent:#f28c38}
+.cert{--accent:#3db5c6}
+@media (max-width:760px){.gallery.three{grid-template-columns:repeat(2,minmax(0,1fr))}}
