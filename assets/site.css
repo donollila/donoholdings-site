@@ -171,3 +171,4 @@ details > div p:last-child{margin-bottom:0}
 .lift{--accent:#f28c38}
 .cert{--accent:#3db5c6}
 @media (max-width:760px){.gallery.three{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.isbns{padding-left:20px;margin:8px 0 14px}.isbns li{margin:4px 0}
