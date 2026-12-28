@@ -182,3 +182,4 @@ details > div p:last-child{margin-bottom:0}
 .isbns{padding-left:20px;margin:8px 0 14px}.isbns li{margin:4px 0}
 
 .reviews{display:grid;gap:14px;margin:8px 0 10px}.reviews blockquote{margin:0;padding:14px 18px;border-radius:8px;background:rgba(127,127,127,.08)}.reviews blockquote p{margin:0 0 6px;font-style:italic;font-size:1.08em}.reviews cite{font-style:normal;font-size:.85em;opacity:.8}
+.howto{width:100%;height:auto;border-radius:10px;margin:6px 0 4px;background:#08263a;display:block}
